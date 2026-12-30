@@ -48,7 +48,6 @@ const PAGE_HTML = `  <nav data-m="nav" style="position: fixed; top: 0; left: 0; 
         <a class="pt-btn pt-btn-ghost" href="#servicios">Ver servicios ↓</a>
       </div>
     </div>
-    <div class="pt-robot"><img src="/assets/robot-tecnico.webp" width="900" height="1033" alt="Robot técnico reparando una placa con microscopio"></div>
   </section>
 
   <section id="servicios" data-screen-label="Servicios" style="position: relative; padding: clamp(80px, 10vw, 140px) clamp(18px, 5vw, 64px);">
