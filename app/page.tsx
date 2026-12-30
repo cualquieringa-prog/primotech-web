@@ -43,7 +43,7 @@ const PAGE_HTML = `  <nav data-m="nav" style="position: fixed; top: 0; left: 0; 
         <div style="position: absolute; left: 12%; top: 50%; width: 7px; height: 7px; margin-top: -3px; border-radius: 50%; background: #39ff14; box-shadow: 0 0 14px #39ff14; animation: pt-pulse 3.2s ease-in-out infinite; pointer-events: none;"></div>
         <div style="position: absolute; right: 22%; top: 50%; width: 5px; height: 5px; margin-top: -2px; border-radius: 50%; background: #39ff14; box-shadow: 0 0 12px #39ff14; animation: pt-pulse 4.1s ease-in-out infinite; pointer-events: none;"></div>
       </div>
-      <p data-m="hero-lead" style="margin: 20px 0 0; font-size: clamp(16px, 2.1vw, 20px); line-height: 1.6; color: #b6c8b3; text-wrap: pretty;">Reparamos Notebooks, iPhones, iPads, MacBooks, Apple watch, smartphones de toda marca, smartwatches, consolas, TV y Smart TV, parlantes portátiles y PCs de escritorio. Reparamos a nivel componente, con microsoldadura. Te esperamos en el centro de Nueva Córdoba.</p>
+      <p data-m="hero-lead" style="margin: 20px 0 0; font-size: clamp(16px, 2.1vw, 20px); line-height: 1.6; color: #b6c8b3; text-wrap: pretty;">Reparamos: Notebooks, iPhones, iPads, MacBooks, Celulares de todas las marcas, Apple Watch y otros Smartwatches, Consolas, TV y Smart TV, Parlantes portátiles y PCs de escritorio. Trabajamos a nivel componente, con microsoldadura. Te esperamos en el centro de Nueva Córdoba.</p>
       <div data-m="hero-cta" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 32px;">
         <a class="pt-btn pt-btn-ghost" href="#servicios">Ver servicios ↓</a>
       </div>
