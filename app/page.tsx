@@ -60,7 +60,7 @@ const PAGE_HTML = `  <nav data-m="nav" style="position: fixed; top: 0; left: 0; 
           <p style="margin: 0 0 14px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #39ff14;">Servicios</p>
           <h2 style="margin: 0; font-size: clamp(34px, 5.4vw, 60px); line-height: 1.02; font-weight: 700; letter-spacing: -.035em; color: #f4fff1;">Qué reparamos</h2>
         </div>
-        <p style="margin: 18px 0 0; max-width: 640px; font-size: 17px; line-height: 1.65; color: #9fb29c; text-wrap: pretty;">Reparamos a nivel componente, con microsoldadura. También cambio de módulos y recuperación de datos.</p>
+        <p style="margin: 18px 0 0; max-width: 760px; font-size: 17px; line-height: 1.65; color: #9fb29c; text-wrap: pretty;">Reparamos a nivel componente, con microsoldadura. También recuperación de datos.</p>
       </div>
 
       <div class="pt-services">
