@@ -9,8 +9,8 @@ export default function Gracias() {
         Recibimos tu mensaje y te vamos a responder a la brevedad. Si preferís una respuesta más rápida, escribinos directamente por WhatsApp.
       </p>
       <div className="flex flex-col sm:flex-row gap-4">
-        <a href={WHATSAPP_LINK} className="bg-[#39ff14] text-black font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">Escribinos por WhatsApp</a>
-        <Link href="/" className="border border-[#39ff14]/40 text-[#39ff14] font-semibold px-8 py-3 rounded-full hover:border-[#39ff14] transition">Volver al inicio</Link>
+        <a href={WHATSAPP_LINK} className="bg-[#39ff14] text-black font-semibold px-8 py-3 rounded-[14px] hover:opacity-90 transition">Escribinos por WhatsApp</a>
+        <Link href="/" className="border border-[#39ff14]/40 text-[#39ff14] font-semibold px-8 py-3 rounded-[14px] hover:border-[#39ff14] transition">Volver al inicio</Link>
       </div>
     </div>
   );
