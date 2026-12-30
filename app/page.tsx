@@ -43,7 +43,7 @@ const PAGE_HTML = `  <nav data-m="nav" style="position: fixed; top: 0; left: 0; 
         <div style="position: absolute; left: 12%; top: 50%; width: 7px; height: 7px; margin-top: -3px; border-radius: 50%; background: #39ff14; box-shadow: 0 0 14px #39ff14; animation: pt-pulse 3.2s ease-in-out infinite; pointer-events: none;"></div>
         <div style="position: absolute; right: 22%; top: 50%; width: 5px; height: 5px; margin-top: -2px; border-radius: 50%; background: #39ff14; box-shadow: 0 0 12px #39ff14; animation: pt-pulse 4.1s ease-in-out infinite; pointer-events: none;"></div>
       </div>
-      <p data-m="hero-lead" style="margin: 20px 0 0; font-size: clamp(16px, 2.1vw, 20px); line-height: 1.6; color: #b6c8b3; text-wrap: pretty;">Reparamos notebooks, iPhones, iPads, MacBooks, smartphones, smartwatches, consolas, TV y Smart TV, parlantes portátiles y PCs de escritorio. Te esperamos en el centro de Nueva Córdoba.</p>
+      <p data-m="hero-lead" style="margin: 20px 0 0; font-size: clamp(16px, 2.1vw, 20px); line-height: 1.6; color: #b6c8b3; text-wrap: pretty;">Reparamos notebooks, iPhones, iPads, MacBooks, smartphones, smartwatches, consolas, TV y Smart TV, parlantes portátiles y PCs de escritorio. Reparamos a nivel componente, con microsoldadura. Te esperamos en el centro de Nueva Córdoba.</p>
       <div data-m="hero-cta" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 32px;">
         <a class="pt-btn pt-btn-ghost" href="#servicios">Ver servicios ↓</a>
       </div>
@@ -60,7 +60,7 @@ const PAGE_HTML = `  <nav data-m="nav" style="position: fixed; top: 0; left: 0; 
           <p style="margin: 0 0 14px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #39ff14;">Servicios</p>
           <h2 style="margin: 0; font-size: clamp(34px, 5.4vw, 60px); line-height: 1.02; font-weight: 700; letter-spacing: -.035em; color: #f4fff1;">Qué reparamos</h2>
         </div>
-        <p style="margin: 18px 0 0; max-width: 640px; font-size: 17px; line-height: 1.65; color: #9fb29c; text-wrap: pretty;">Presupuesto antes de tocar el equipo, siempre que se pueda. Trabajamos con microsoldadura, cambio de módulos y recuperación de datos.</p>
+        <p style="margin: 18px 0 0; max-width: 640px; font-size: 17px; line-height: 1.65; color: #9fb29c; text-wrap: pretty;">Reparamos a nivel componente, con microsoldadura. También cambio de módulos y recuperación de datos.</p>
       </div>
 
       <div class="pt-services">
