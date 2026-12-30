@@ -105,5 +105,8 @@ body {
   .pt-services { grid-template-columns: repeat(3, 1fr); }
   .pt-steps { grid-template-columns: repeat(4, 1fr); }
   [data-m="hero-lead"] { max-width: min(640px, 44vw); }
-  .pt-robot { position: absolute; left: -60px; top: 165px; width: clamp(245px, 24.2vw, 349px); margin: 0; }
+  .pt-robot { position: absolute; left: 8px; top: 380px; width: 24vw; margin: 0; }
+}
+@media (min-width: 1280px) {
+  .pt-robot { top: 165px; width: min(349px, calc(50vw - 391px)); }
 }
